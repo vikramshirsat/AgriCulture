@@ -1,0 +1,80 @@
+/* Fonts */
+:root {
+    --default-font: "Open Sans", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    --heading-font: "Marcellus", sans-serif;
+    --nav-font: "Marcellus", sans-serif;
+}
+
+
+
+
+html,
+body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+
+#footer a.hover-success:hover {
+    color: var(--bs-success) !important;
+}
+
+#recent-posts h5.recent-p:hover {
+    color: var(--bs-success) !important;
+}
+
+#recent-posts a.arrow:hover {
+    color: var(--bs-success) !important;
+}
+
+/* Apply default font to all text */
+body {
+    font-family: var(--default-font);
+    color: #212529;
+    /* Bootstrap default text color */
+}
+
+/* Headings use the heading font */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--heading-font);
+    font-weight: 400;
+}
+
+/* Navbar uses the nav font */
+.navbar .nav-link,
+.navbar-brand {
+    font-family: var(--nav-font);
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+#footer {
+    font-family: var(--default-font);
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+#footer h6,
+#footer h3 {
+    font-family: var(--heading-font);
+    font-weight: 400;
+}
+
+/*blur the image*/
+.carousel-item img {
+    filter: blur(1px) brightness(70%);
+}
+
+a.bg-color:hover {
+    color: var(--bs-light) !important;
+    background-color: var(--bs-success) !important;
+}

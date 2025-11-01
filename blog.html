@@ -1,0 +1,756 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AgriCulture</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+
+
+    <!--favicon-->
+    <link rel="icon" href="img/favicon.png">
+
+    <!--css-->
+    <link rel="stylesheet" href="main.css">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&family=Marcellus:wght@400&display=swap"
+        rel="stylesheet">
+    <!--icons-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <section class="container-fluid g-0 bg-white" id="mainwrapper">
+        <section class="container-fluid fixed-top p-0 bg-white" id="header">
+            <section class="container">
+                <section class="row">
+                    <div class="col-12">
+                        <nav class="navbar navbar-expand-lg bg-white ">
+                            <div class="container-fluid">
+                                <a class="navbar-brand" href="index.html"><img src="img/logo.png" class="img-fluid"
+                                        alt=""></a>
+                                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown"
+                                    aria-expanded="false" aria-label="Toggle navigation">
+                                    <span class="navbar-toggler-icon"></span>
+                                </button>
+                                <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                                    <ul class="navbar-nav ms-auto">
+                                        <li class="nav-item">
+                                            <a class="nav-link text-dark" href="index.html">Home</a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a class="nav-link text-dark" href="about.html">About Us</a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a class="nav-link text-dark" href="services.html">Our Services</a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a class="nav-link text-dark" href="testimonials.html">Testimonials</a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a class="nav-link active text-success" aria-current="page"
+                                                href="blog.html">Blog</a>
+                                        </li>
+
+                                        <!-- <li class="nav-item dropdown">
+                                            <a class="nav-link dropdown-toggle text-dark" href="#" role="button"
+                                                data-bs-toggle="dropdown" aria-expanded="false">
+                                                Dropdown
+                                            </a>
+                                            <ul class="dropdown-menu">
+                                                <li><a class="dropdown-item" href="#">Action</a></li>
+                                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                            </ul>
+                                        </li> -->
+
+                                        <li class="nav-item">
+                                            <a class="nav-link text-dark" href="contact.html">Contact</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </nav>
+                    </div>
+                </section>
+            </section>
+        </section> <!--end of header-->
+
+        <br>
+        <br>
+        <br>
+        <br>
+
+        <section class="container-fluid g-0 mb-1" id="breadcrum-task">
+            <section class="position-relative text-white text-center">
+                <!-- Background image -->
+                <div class="bg-image" style="background-image: url('img/page-title-bg.webp');
+                height: 300px;
+                background-size: cover;
+                background-position: center;">
+                </div>
+
+                <!-- Dark overlay (50%) -->
+                <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark opacity-50"></div>
+
+                <!-- Breadcrumb content -->
+                <div class="position-absolute top-50 start-50 translate-middle">
+                    <h2 class="fw-bold mb-3">Blog</h2>
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb justify-content-center mb-0">
+                            <li class="breadcrumb-item"><a href="index.html"
+                                    class="text-white text-decoration-none">Home</a></li>
+                            <li class="breadcrumb-item active text-white" aria-current="page">Blog</li>
+                        </ol>
+                    </nav>
+                </div>
+            </section>
+        </section> <!--end of breadcrum-task-->
+
+
+        <section class="container-fluid g-0" id="recent-posts-1">
+            <section class="container">
+                <section class="row">
+
+                    <div class="col-12 col-md-6 col-xl-4 shadow-sm mt-3">
+                        <div class="card rounded-0 border-0 h-100 mx-auto">
+                            <div class="position-relative">
+                                <img src="img/blog/blog-1.jpg" class="card-img-top" alt="...">
+                                <span class="badge bg-success position-absolute bottom-0 start-0 px-3 py-2 rounded-0">
+                                    <h5 class="mb-0 fw-bold lh-1">1</h5>
+                                    <small class="text-uppercase d-block">December</small>
+                                </span>
+                            </div>
+                            <div class="card-body">
+                                <p class="card-text">
+                                <div class="bg-white border-0 d-flex align-items-center text-muted small">
+                                    <i class="bi bi-person me-2 text-success"></i> Mario Douglas
+                                    <span class="mx-2">/</span>
+                                    <i class="bi bi-folder me-2 text-success"></i> Sports
+                                </div>
+                                </p>
+                                <h5 class="card-title recent-p fw-bold">Et quae iure vel ut odit alias.</h5>
+
+                                <a href="#" class="arrow text-decoration-none fw-semibold text-muted">
+                                    Read More <i class="bi bi-arrow-right ms-1"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-xl-4 shadow-sm mt-3">
+                        <div class="card rounded-0 border-0 h-100 mx-auto">
+                            <div class="position-relative">
+                                <img src="img/blog/blog-2.jpg" class="card-img-top" alt="...">
+                                <span class="badge bg-success position-absolute bottom-0 start-0 px-3 py-2 rounded-0">
+                                    <h5 class="mb-0 fw-bold lh-1">2</h5>
+                                    <small class="text-uppercase d-block">December</small>
+                                </span>
+                            </div>
+                            <div class="card-body">
+                                <p class="card-text">
+                                <div class="bg-white border-0 d-flex align-items-center text-muted small">
+                                    <i class="bi bi-person me-2 text-success"></i> Mario Douglas
+                                    <span class="mx-2">/</span>
+                                    <i class="bi bi-folder me-2 text-success"></i> Sports
+                                </div>
+                                </p>
+                                <h5 class="card-title recent-p fw-bold">Et quae iure vel ut odit alias.</h5>
+
+                                <a href="#" class="arrow text-decoration-none fw-semibold text-muted">
+                                    Read More <i class="bi bi-arrow-right ms-1"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-xl-4 shadow-sm mt-3">
+                        <div class="card rounded-0 border-0 h-100 mx-auto">
+                            <div class="position-relative">
+                                <img src="img/blog/blog-3.jpg" class="card-img-top" alt="...">
+                                <span class="badge bg-success position-absolute bottom-0 start-0 px-3 py-2 rounded-0">
+                                    <h5 class="mb-0 fw-bold lh-1">3</h5>
+                                    <small class="text-uppercase d-block">December</small>
+                                </span>
+                            </div>
+                            <div class="card-body">
+                                <p class="card-text">
+                                <div class="bg-white border-0 d-flex align-items-center text-muted small">
+                                    <i class="bi bi-person me-2 text-success"></i> Mario Douglas
+                                    <span class="mx-2">/</span>
+                                    <i class="bi bi-folder me-2 text-success"></i> Sports
+                                </div>
+                                </p>
+                                <h5 class="card-title recent-p fw-bold">Et quae iure vel ut odit alias.</h5>
+
+                                <a href="#" class="arrow text-decoration-none fw-semibold text-muted">
+                                    Read More <i class="bi bi-arrow-right ms-1"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-xl-4 shadow-sm mt-3">
+                        <div class="card rounded-0 border-0 h-100 mx-auto">
+                            <div class="position-relative">
+                                <img src="img/blog/blog-4.jpg" class="card-img-top" alt="...">
+                                <span class="badge bg-success position-absolute bottom-0 start-0 px-3 py-2 rounded-0">
+                                    <h5 class="mb-0 fw-bold lh-1">4</h5>
+                                    <small class="text-uppercase d-block">December</small>
+                                </span>
+                            </div>
+                            <div class="card-body">
+                                <p class="card-text">
+                                <div class="bg-white border-0 d-flex align-items-center text-muted small">
+                                    <i class="bi bi-person me-2 text-success"></i> Mario Douglas
+                                    <span class="mx-2">/</span>
+                                    <i class="bi bi-folder me-2 text-success"></i> Sports
+                                </div>
+                                </p>
+                                <h5 class="card-title recent-p fw-bold">Et quae iure vel ut odit alias.</h5>
+
+                                <a href="#" class="arrow text-decoration-none fw-semibold text-muted">
+                                    Read More <i class="bi bi-arrow-right ms-1"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-xl-4 shadow-sm mt-3">
+                        <div class="card rounded-0 border-0 h-100 mx-auto">
+                            <div class="position-relative">
+                                <img src="img/blog/blog-5.jpg" class="card-img-top" alt="...">
+                                <span class="badge bg-success position-absolute bottom-0 start-0 px-3 py-2 rounded-0">
+                                    <h5 class="mb-0 fw-bold lh-1">5</h5>
+                                    <small class="text-uppercase d-block">December</small>
+                                </span>
+                            </div>
+                            <div class="card-body">
+                                <p class="card-text">
+                                <div class="bg-white border-0 d-flex align-items-center text-muted small">
+                                    <i class="bi bi-person me-2 text-success"></i> Mario Douglas
+                                    <span class="mx-2">/</span>
+                                    <i class="bi bi-folder me-2 text-success"></i> Sports
+                                </div>
+                                </p>
+                                <h5 class="card-title recent-p fw-bold">Et quae iure vel ut odit alias.</h5>
+
+                                <a href="#" class="arrow text-decoration-none fw-semibold text-muted">
+                                    Read More <i class="bi bi-arrow-right ms-1"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-xl-4 shadow-sm mt-3">
+                        <div class="card rounded-0 border-0 h-100 mx-auto">
+                            <div class="position-relative">
+                                <img src="img/blog/blog-6.jpg" class="card-img-top" alt="...">
+                                <span class="badge bg-success position-absolute bottom-0 start-0 px-3 py-2 rounded-0">
+                                    <h5 class="mb-0 fw-bold lh-1">6</h5>
+                                    <small class="text-uppercase d-block">December</small>
+                                </span>
+                            </div>
+                            <div class="card-body">
+                                <p class="card-text">
+                                <div class="bg-white border-0 d-flex align-items-center text-muted small">
+                                    <i class="bi bi-person me-2 text-success"></i> Mario Douglas
+                                    <span class="mx-2">/</span>
+                                    <i class="bi bi-folder me-2 text-success"></i> Sports
+                                </div>
+                                </p>
+                                <h5 class="card-title recent-p fw-bold">Et quae iure vel ut odit alias.</h5>
+
+                                <a href="#" class="arrow text-decoration-none fw-semibold text-muted">
+                                    Read More <i class="bi bi-arrow-right ms-1"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </section>
+            </section>
+        </section> <!--end of recent-posts-1-->
+
+        <section class="container-fluid g-0" id="recent-posts-2">
+            <section class="container">
+                <section class="row">
+
+                    <div class="col-12 col-md-6 col-xl-4 shadow-sm mt-3">
+                        <div class="card rounded-0 border-0 h-100 mx-auto">
+                            <div class="position-relative">
+                                <img src="img/blog/blog-1.jpg" class="card-img-top" alt="...">
+                                <span class="badge bg-success position-absolute bottom-0 start-0 px-3 py-2 rounded-0">
+                                    <h5 class="mb-0 fw-bold lh-1">7</h5>
+                                    <small class="text-uppercase d-block">December</small>
+                                </span>
+                            </div>
+                            <div class="card-body">
+                                <p class="card-text">
+                                <div class="bg-white border-0 d-flex align-items-center text-muted small">
+                                    <i class="bi bi-person me-2 text-success"></i> Mario Douglas
+                                    <span class="mx-2">/</span>
+                                    <i class="bi bi-folder me-2 text-success"></i> Sports
+                                </div>
+                                </p>
+                                <h5 class="card-title recent-p fw-bold">Et quae iure vel ut odit alias.</h5>
+
+                                <a href="#" class="arrow text-decoration-none fw-semibold text-muted">
+                                    Read More <i class="bi bi-arrow-right ms-1"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-xl-4 shadow-sm mt-3">
+                        <div class="card rounded-0 border-0 h-100 mx-auto">
+                            <div class="position-relative">
+                                <img src="img/blog/blog-2.jpg" class="card-img-top" alt="...">
+                                <span class="badge bg-success position-absolute bottom-0 start-0 px-3 py-2 rounded-0">
+                                    <h5 class="mb-0 fw-bold lh-1">8</h5>
+                                    <small class="text-uppercase d-block">December</small>
+                                </span>
+                            </div>
+                            <div class="card-body">
+                                <p class="card-text">
+                                <div class="bg-white border-0 d-flex align-items-center text-muted small">
+                                    <i class="bi bi-person me-2 text-success"></i> Mario Douglas
+                                    <span class="mx-2">/</span>
+                                    <i class="bi bi-folder me-2 text-success"></i> Sports
+                                </div>
+                                </p>
+                                <h5 class="card-title recent-p fw-bold">Et quae iure vel ut odit alias.</h5>
+
+                                <a href="#" class="arrow text-decoration-none fw-semibold text-muted">
+                                    Read More <i class="bi bi-arrow-right ms-1"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-xl-4 shadow-sm mt-3">
+                        <div class="card rounded-0 border-0 h-100 mx-auto">
+                            <div class="position-relative">
+                                <img src="img/blog/blog-3.jpg" class="card-img-top" alt="...">
+                                <span class="badge bg-success position-absolute bottom-0 start-0 px-3 py-2 rounded-0">
+                                    <h5 class="mb-0 fw-bold lh-1">9</h5>
+                                    <small class="text-uppercase d-block">December</small>
+                                </span>
+                            </div>
+                            <div class="card-body">
+                                <p class="card-text">
+                                <div class="bg-white border-0 d-flex align-items-center text-muted small">
+                                    <i class="bi bi-person me-2 text-success"></i> Mario Douglas
+                                    <span class="mx-2">/</span>
+                                    <i class="bi bi-folder me-2 text-success"></i> Sports
+                                </div>
+                                </p>
+                                <h5 class="card-title recent-p fw-bold">Et quae iure vel ut odit alias.</h5>
+
+                                <a href="#" class="arrow text-decoration-none fw-semibold text-muted">
+                                    Read More <i class="bi bi-arrow-right ms-1"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-xl-4 shadow-sm mt-3">
+                        <div class="card rounded-0 border-0 h-100 mx-auto">
+                            <div class="position-relative">
+                                <img src="img/blog/blog-4.jpg" class="card-img-top" alt="...">
+                                <span class="badge bg-success position-absolute bottom-0 start-0 px-3 py-2 rounded-0">
+                                    <h5 class="mb-0 fw-bold lh-1">10</h5>
+                                    <small class="text-uppercase d-block">December</small>
+                                </span>
+                            </div>
+                            <div class="card-body">
+                                <p class="card-text">
+                                <div class="bg-white border-0 d-flex align-items-center text-muted small">
+                                    <i class="bi bi-person me-2 text-success"></i> Mario Douglas
+                                    <span class="mx-2">/</span>
+                                    <i class="bi bi-folder me-2 text-success"></i> Sports
+                                </div>
+                                </p>
+                                <h5 class="card-title recent-p fw-bold">Et quae iure vel ut odit alias.</h5>
+
+                                <a href="#" class="arrow text-decoration-none fw-semibold text-muted">
+                                    Read More <i class="bi bi-arrow-right ms-1"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-xl-4 shadow-sm mt-3">
+                        <div class="card rounded-0 border-0 h-100 mx-auto">
+                            <div class="position-relative">
+                                <img src="img/blog/blog-5.jpg" class="card-img-top" alt="...">
+                                <span class="badge bg-success position-absolute bottom-0 start-0 px-3 py-2 rounded-0">
+                                    <h5 class="mb-0 fw-bold lh-1">11</h5>
+                                    <small class="text-uppercase d-block">December</small>
+                                </span>
+                            </div>
+                            <div class="card-body">
+                                <p class="card-text">
+                                <div class="bg-white border-0 d-flex align-items-center text-muted small">
+                                    <i class="bi bi-person me-2 text-success"></i> Mario Douglas
+                                    <span class="mx-2">/</span>
+                                    <i class="bi bi-folder me-2 text-success"></i> Sports
+                                </div>
+                                </p>
+                                <h5 class="card-title recent-p fw-bold">Et quae iure vel ut odit alias.</h5>
+
+                                <a href="#" class="arrow text-decoration-none fw-semibold text-muted">
+                                    Read More <i class="bi bi-arrow-right ms-1"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-xl-4 shadow-sm mt-3">
+                        <div class="card rounded-0 border-0 h-100 mx-auto">
+                            <div class="position-relative">
+                                <img src="img/blog/blog-6.jpg" class="card-img-top" alt="...">
+                                <span class="badge bg-success position-absolute bottom-0 start-0 px-3 py-2 rounded-0">
+                                    <h5 class="mb-0 fw-bold lh-1">12</h5>
+                                    <small class="text-uppercase d-block">December</small>
+                                </span>
+                            </div>
+                            <div class="card-body">
+                                <p class="card-text">
+                                <div class="bg-white border-0 d-flex align-items-center text-muted small">
+                                    <i class="bi bi-person me-2 text-success"></i> Mario Douglas
+                                    <span class="mx-2">/</span>
+                                    <i class="bi bi-folder me-2 text-success"></i> Sports
+                                </div>
+                                </p>
+                                <h5 class="card-title recent-p fw-bold">Et quae iure vel ut odit alias.</h5>
+
+                                <a href="#" class="arrow text-decoration-none fw-semibold text-muted">
+                                    Read More <i class="bi bi-arrow-right ms-1"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </section>
+            </section>
+        </section> <!--end of recent-posts-2-->
+
+        <section class="container-fluid g-0" id="recent-posts-3">
+            <section class="container">
+                <section class="row">
+
+                    <div class="col-12 col-md-6 col-xl-4 shadow-sm mt-3">
+                        <div class="card rounded-0 border-0 h-100 mx-auto">
+                            <div class="position-relative">
+                                <img src="img/blog/blog-1.jpg" class="card-img-top" alt="...">
+                                <span class="badge bg-success position-absolute bottom-0 start-0 px-3 py-2 rounded-0">
+                                    <h5 class="mb-0 fw-bold lh-1">13</h5>
+                                    <small class="text-uppercase d-block">December</small>
+                                </span>
+                            </div>
+                            <div class="card-body">
+                                <p class="card-text">
+                                <div class="bg-white border-0 d-flex align-items-center text-muted small">
+                                    <i class="bi bi-person me-2 text-success"></i> Mario Douglas
+                                    <span class="mx-2">/</span>
+                                    <i class="bi bi-folder me-2 text-success"></i> Sports
+                                </div>
+                                </p>
+                                <h5 class="card-title recent-p fw-bold">Et quae iure vel ut odit alias.</h5>
+
+                                <a href="#" class="arrow text-decoration-none fw-semibold text-muted">
+                                    Read More <i class="bi bi-arrow-right ms-1"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-xl-4 shadow-sm mt-3">
+                        <div class="card rounded-0 border-0 h-100 mx-auto">
+                            <div class="position-relative">
+                                <img src="img/blog/blog-2.jpg" class="card-img-top" alt="...">
+                                <span class="badge bg-success position-absolute bottom-0 start-0 px-3 py-2 rounded-0">
+                                    <h5 class="mb-0 fw-bold lh-1">14</h5>
+                                    <small class="text-uppercase d-block">December</small>
+                                </span>
+                            </div>
+                            <div class="card-body">
+                                <p class="card-text">
+                                <div class="bg-white border-0 d-flex align-items-center text-muted small">
+                                    <i class="bi bi-person me-2 text-success"></i> Mario Douglas
+                                    <span class="mx-2">/</span>
+                                    <i class="bi bi-folder me-2 text-success"></i> Sports
+                                </div>
+                                </p>
+                                <h5 class="card-title recent-p fw-bold">Et quae iure vel ut odit alias.</h5>
+
+                                <a href="#" class="arrow text-decoration-none fw-semibold text-muted">
+                                    Read More <i class="bi bi-arrow-right ms-1"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-xl-4 shadow-sm mt-3">
+                        <div class="card rounded-0 border-0 h-100 mx-auto">
+                            <div class="position-relative">
+                                <img src="img/blog/blog-3.jpg" class="card-img-top" alt="...">
+                                <span class="badge bg-success position-absolute bottom-0 start-0 px-3 py-2 rounded-0">
+                                    <h5 class="mb-0 fw-bold lh-1">15</h5>
+                                    <small class="text-uppercase d-block">December</small>
+                                </span>
+                            </div>
+                            <div class="card-body">
+                                <p class="card-text">
+                                <div class="bg-white border-0 d-flex align-items-center text-muted small">
+                                    <i class="bi bi-person me-2 text-success"></i> Mario Douglas
+                                    <span class="mx-2">/</span>
+                                    <i class="bi bi-folder me-2 text-success"></i> Sports
+                                </div>
+                                </p>
+                                <h5 class="card-title recent-p fw-bold">Et quae iure vel ut odit alias.</h5>
+
+                                <a href="#" class="arrow text-decoration-none fw-semibold text-muted">
+                                    Read More <i class="bi bi-arrow-right ms-1"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-xl-4 shadow-sm mt-3">
+                        <div class="card rounded-0 border-0 h-100 mx-auto">
+                            <div class="position-relative">
+                                <img src="img/blog/blog-4.jpg" class="card-img-top" alt="...">
+                                <span class="badge bg-success position-absolute bottom-0 start-0 px-3 py-2 rounded-0">
+                                    <h5 class="mb-0 fw-bold lh-1">16</h5>
+                                    <small class="text-uppercase d-block">December</small>
+                                </span>
+                            </div>
+                            <div class="card-body">
+                                <p class="card-text">
+                                <div class="bg-white border-0 d-flex align-items-center text-muted small">
+                                    <i class="bi bi-person me-2 text-success"></i> Mario Douglas
+                                    <span class="mx-2">/</span>
+                                    <i class="bi bi-folder me-2 text-success"></i> Sports
+                                </div>
+                                </p>
+                                <h5 class="card-title recent-p fw-bold">Et quae iure vel ut odit alias.</h5>
+
+                                <a href="#" class="arrow text-decoration-none fw-semibold text-muted">
+                                    Read More <i class="bi bi-arrow-right ms-1"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-xl-4 shadow-sm mt-3">
+                        <div class="card rounded-0 border-0 h-100 mx-auto">
+                            <div class="position-relative">
+                                <img src="img/blog/blog-5.jpg" class="card-img-top" alt="...">
+                                <span class="badge bg-success position-absolute bottom-0 start-0 px-3 py-2 rounded-0">
+                                    <h5 class="mb-0 fw-bold lh-1">17</h5>
+                                    <small class="text-uppercase d-block">December</small>
+                                </span>
+                            </div>
+                            <div class="card-body">
+                                <p class="card-text">
+                                <div class="bg-white border-0 d-flex align-items-center text-muted small">
+                                    <i class="bi bi-person me-2 text-success"></i> Mario Douglas
+                                    <span class="mx-2">/</span>
+                                    <i class="bi bi-folder me-2 text-success"></i> Sports
+                                </div>
+                                </p>
+                                <h5 class="card-title recent-p fw-bold">Et quae iure vel ut odit alias.</h5>
+
+                                <a href="#" class="arrow text-decoration-none fw-semibold text-muted">
+                                    Read More <i class="bi bi-arrow-right ms-1"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-xl-4 shadow-sm mt-3">
+                        <div class="card rounded-0 border-0 h-100 mx-auto">
+                            <div class="position-relative">
+                                <img src="img/blog/blog-6.jpg" class="card-img-top" alt="...">
+                                <span class="badge bg-success position-absolute bottom-0 start-0 px-3 py-2 rounded-0">
+                                    <h5 class="mb-0 fw-bold lh-1">18</h5>
+                                    <small class="text-uppercase d-block">December</small>
+                                </span>
+                            </div>
+                            <div class="card-body">
+                                <p class="card-text">
+                                <div class="bg-white border-0 d-flex align-items-center text-muted small">
+                                    <i class="bi bi-person me-2 text-success"></i> Mario Douglas
+                                    <span class="mx-2">/</span>
+                                    <i class="bi bi-folder me-2 text-success"></i> Sports
+                                </div>
+                                </p>
+                                <h5 class="card-title recent-p fw-bold">Et quae iure vel ut odit alias.</h5>
+
+                                <a href="#" class="arrow text-decoration-none fw-semibold text-muted">
+                                    Read More <i class="bi bi-arrow-right ms-1"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </section>
+            </section>
+        </section> <!--end of recent-posts-3-->
+
+        <!--pagination-->
+        <section class="container-fluid g-0" id="page-task">
+            <section class="container mt-5">
+                <section class="row">
+                    <nav aria-label="Page navigation example">
+                        <ul class="pagination justify-content-center mb-0">
+                            <li class="page-item">
+                                <a class="page-link text-dark bg-color border-0" href="#recent-posts-1" aria-label="Previous">
+                                    <i class="bi bi-chevron-left"></i>
+                                </a>
+                            </li>
+                            <li class="page-item"><a class="page-link text-dark bg-color border-0 " href="#recent-posts-1">1</a></li>
+                            <li class="page-item"><a class="page-link text-dark bg-color border-0 " href="#recent-posts-2">2</a></li>
+                            <li class="page-item"><a class="page-link text-dark bg-color border-0 " href="#recent-posts-3">3</a></li>
+                            <li class="page-item">
+                                <a class="page-link text-dark bg-color border-0" href="#recent-posts-3" aria-label="Next">
+                                    <i class="bi bi-chevron-right"></i>
+                                </a>
+                            </li>
+                        </ul>
+                    </nav>
+                </section>
+            </section>
+        </section> <!--end of page-task-->
+
+        <section class="container-fluid mt-5" id="subscribe">
+            <section class="container">
+                <section class="row">
+                    <div class="col-12 col-xl-6">
+                        <h2 style="color: #2D465E;">SUBSCRIBE TO OUR NEWSLETTER</h2>
+                        <p class="text-muted">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nesciunt,
+                            reprehenderit!</p>
+                    </div>
+                    <div class="col-12 col-xl-6 p-2">
+                        <div class="input-group input-group-lg mb-3 border border-success rounded-0">
+                            <input type="text" class="form-control border-0" placeholder="Enter your email"
+                                aria-label="Recipient's email" aria-describedby="basic-addon2">
+                            <button class="btn bg-success text-white rounded-0 px-4" type="button">
+                                Subscribe
+                            </button>
+                        </div>
+                    </div>
+                </section>
+            </section>
+        </section> <!--end of subscribe-->
+
+        <section class="container-fluid bg-dark py-5" id="footer">
+            <section class="container">
+                <section class="row">
+                    <div class="col-12 col-md-4 col-xl-4 text-white">
+                        <ul type="none">
+                            <h3 class="text-white pb-3">AgriCulture</h3>
+                            <address>A108 Adam Street<br>New York, NY 535022</address>
+                            <a href="tel:+155895548855" class="text-white text-decoration-none"><strong>Phone:</strong>
+                                +1 5589 55488 55</a> <br>
+                            <a href="mailto:info@example.com"
+                                class="text-white text-decoration-none"><strong>Email:</strong> info@example.com</a>
+                        </ul>
+                    </div>
+                    <div class="col-12 col-md-4 col-xl-2 text-white">
+
+                        <ul type="none">
+                            <li>
+                                <h6>Useful Links</h6>
+                            </li>
+                            <li>
+                                <div class="border-bottom border-success border-3"
+                                    style="width: 30px;  height: 3px; margin-top: -5px; margin-bottom: 10px;"></div>
+                            </li>
+                            <li><a href="#" class="text-white-50 text-decoration-none hover-success">Home</a></li>
+                            <li><a href="#" class="text-white-50 text-decoration-none hover-success">About us</a></li>
+                            <li><a href="#" class="text-white-50 text-decoration-none hover-success">Services</a></li>
+                            <li><a href="#" class="text-white-50 text-decoration-none hover-success">Terms of
+                                    service</a></li>
+                            <li><a href="#" class="text-white-50 text-decoration-none hover-success">Privacy policy</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="col-12 col-md-4 col-xl-2 text-white">
+                        <ul type="none">
+                            <li>
+                                <h6>Our Services</h6>
+                            </li>
+                            <div class="border-bottom border-success border-3"
+                                style="width: 30px;  height: 3px; margin-top: -5px; margin-bottom: 10px;"></div>
+                            <li><a href="#" class="text-white-50 text-decoration-none hover-success">Web Design</a></li>
+                            <li><a href="#" class="text-white-50 text-decoration-none hover-success">Web Development</a>
+                            </li>
+                            <li><a href="#" class="text-white-50 text-decoration-none hover-success">Product
+                                    Management</a></li>
+                            <li><a href="#" class="text-white-50 text-decoration-none hover-success">Marketing</a></li>
+                            <li><a href="#" class="text-white-50 text-decoration-none hover-success">Graphic Design</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="col-12 col-md-4 col-xl-2 text-white">
+                        <ul type="none">
+                            <li>
+                                <h6>Hic solutasetp</h6>
+                            </li>
+                            <div class="border-bottom border-success border-3"
+                                style="width: 30px;  height: 3px; margin-top: -5px; margin-bottom: 10px;"></div>
+                            <li><a href="#" class="text-white-50 text-decoration-none hover-success">Molestiae
+                                    accusamus</a></li>
+                            <li><a href="#" class="text-white-50 text-decoration-none hover-success">Excepturi
+                                    dignissimos</a></li>
+                            <li><a href="#" class="text-white-50 text-decoration-none hover-success">Suscipit
+                                    distinctio</a></li>
+                            <li><a href="#" class="text-white-50 text-decoration-none hover-success">Dilecta</a></li>
+                            <li><a href="#" class="text-white-50 text-decoration-none hover-success">Sit quas
+                                    consectetur</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-12 col-md-4 col-xl-2 text-white">
+                        <ul type="none">
+                            <li>
+                                <h6>Nobis illum</h6>
+                            </li>
+                            <div class="border-bottom border-success border-3"
+                                style="width: 30px;  height: 3px; margin-top: -5px; margin-bottom: 10px;"></div>
+                            <li><a href="#" class="text-white-50 text-decoration-none hover-success">Ipsam</a></li>
+                            <li><a href="#" class="text-white-50 text-decoration-none hover-success">Laudantium
+                                    dolorum</a></li>
+                            <li><a href="#" class="text-white-50 text-decoration-none hover-success">Dinera</a></li>
+                            <li><a href="#" class="text-white-50 text-decoration-none hover-success">Trodelas</a></li>
+                            <li><a href="#" class="text-white-50 text-decoration-none hover-success">Flexo</a></li>
+                        </ul>
+                    </div>
+                    <div class="row mt-1 align-items-center align-items-lg-start">
+                        <div class="col-12 col-md-6 text-light">
+                            <p>&copy; Copyright <strong>MyWebsite</strong>. All Rights Reserved</p>
+                        </div>
+
+                        <div class="col-12 col-md-6 order-first order-lg-last text-light text-center text-lg-end fs-4">
+                            <a href="#" class="text-success me-3"><i class="bi bi-twitter-x"></i></a>
+                            <a href="#" class="text-success me-3"><i class="bi bi-facebook"></i></a>
+                            <a href="#" class="text-success me-3"><i class="bi bi-instagram"></i></a>
+                            <a href="#" class="text-success"><i class="bi bi-linkedin"></i></a>
+                        </div>
+
+                    </div>
+                </section>
+            </section>
+        </section> <!--end of footer-->
+
+
+
+
+    </section> <!--end of mainwrapper-->
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
